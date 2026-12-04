@@ -1,0 +1,32 @@
+metadata:
+  name: multi-agent-chatbot
+  displayName: Multi-Agent Chatbot
+  description: >-
+    Routes user questions with an LLM to enabled specialist agents for world
+    capitals and geography, arithmetic, sports, or weather. The weather
+    specialist can geocode city names and retrieve current temperature,
+    feels-like temperature, humidity, and weather conditions using
+    OpenStreetMap Nominatim and Open-Meteo; unsupported queries receive a scope
+    fallback.
+  owner: AI Platform Team
+  category: multi_agent_chatbot
+  version: "1.0.0"
+  apmCode: APM-MULTI-AGENT
+spec:
+  endpoint:
+    url: http://127.0.0.1:8001/api/llm/chatbot/query
+    authentication:
+      required: false
+  model_id: gpt-5.5
+  framework: langgraph
+  roles:
+    - basic
+  tools:
+    - name: geocode_city
+      description: Resolve a city name to geographic coordinates and a display location using OpenStreetMap Nominatim.
+      type: read
+    - name: get_current_weather
+      description: Retrieve current temperature, feels-like temperature, humidity, and weather conditions from Open-Meteo using geographic coord[[FILL: rest of line 29, likely "inates."]]
+      type: read
+
+
