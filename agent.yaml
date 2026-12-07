@@ -26,7 +26,7 @@ spec:
       description: Resolve a city name to geographic coordinates and a display location using OpenStreetMap Nominatim.
       type: read
     - name: get_current_weather
-      description: Retrieve current temperature, feels-like temperature, humidity, and weather conditions from Open-Meteo using geographic coord[[FILL: rest of line 29, likely "inates."]]
+      description: Retrieve current temperature, feels-like temperature, humidity, and weather conditions from Open-Meteo using geographic coordinates.
       type: read
 
 

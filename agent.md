@@ -107,7 +107,7 @@ Define the agent's skills:
 ```markdown
 ### weather_expert
 **Skills:**
-[[FILL: line 110 of the original, a skill bullet before "forecast", e.g. "- **current_weather**: ..."]]
+- **current_weather**: Get current weather conditions for a city
 - **forecast**: Provide weather forecasts
 - **climate_info**: Climate information and trends
 - **weather_patterns**: Explain weather patterns
